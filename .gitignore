@@ -23,6 +23,7 @@ NEBA10-imgen.jpeg
 textures_data.js
 
 # OS & Temp
+ventas/*.png
 Thumbs.db
 .DS_Store
 *.tmp
